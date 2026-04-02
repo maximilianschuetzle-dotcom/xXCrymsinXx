@@ -1,0 +1,67 @@
+max-name-length: 10
+suffix-format: " §7%suffix%"
+default-color: "&a"
+
+# Mapping für das GUI (Name -> Code)
+allowed-colors:
+  "§fWeiß": "&f"
+  "§7Hellgrau": "&7"
+  "§8Grau": "&8"
+  "§0Schwarz": "&0"
+  "§cRot": "&c"
+  "§4Dunkelrot": "&4"
+  "§6Gold": "&6"
+  "§eGelb": "&e"
+  "§aGrün": "&a"
+  "§2Dunkelgrün": "&2"
+  "§bAqua": "&b"
+  "§3Türkis": "&3"
+  "§9Blau": "&9"
+  "§1Dunkelblau": "&1"
+  "§dRosa": "&d"
+  "§5Lila": "&5"
+
+allowed-styles:
+  "§lFett": "&l"
+  "§oKursiv": "&o"
+  "§nUnterstrichen": "&n"
+  "§mDurchgestrichen": "&m"
+  "§kMagisch": "&k"
+  "§rZurücksetzen": "&r"
+
+gui:
+  title: "§8» §6Truppe Einstellungen"
+  color-title: "§8» §5Farben & Stile"
+  size: 54
+  items:
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+    leader:
+      material: PLAYER_HEAD
+      name: "§6%player% §7(Anführer)"
+    member:
+      material: PLAYER_HEAD
+      name: "§e%player% §7(Mitglied)"
+    help-button:
+      material: BOOK
+      name: "§b§lHilfe & Befehle"
+      lore:
+        - "§7Klicke hier für alle Infos"
+    color-button:
+      material: PAINTING
+      name: "§a§lFarbe & Stil ändern"
+      lore:
+        - "§7Gestalte deinen Truppennamen"
+    leave-button:
+      material: IRON_DOOR
+      name: "§c§lTruppe verlassen"
+    delete-button:
+      material: TNT_MINECART
+      name: "§4§lTruppe auflösen"
+
+storage: yaml
+debug: false
+invite-enabled: true
+join-enabled: true
+kick-enabled: true
